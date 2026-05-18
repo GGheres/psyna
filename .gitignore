@@ -1,0 +1,40 @@
+# Secrets and local env
+.env
+**/.env
+**/*secret*
+**/*token*
+**/*credentials*
+**/credentials/**
+**/auth.json
+**/auth-profiles.json
+**/openclaw.json
+**/telegram-pairing.json
+
+# Runtime state
+**/logs/**
+**/sessions/**
+**/media/**
+**/delivery-queue/**
+**/devices/**
+**/cron/jobs.json
+**/update-check.json
+**/workspace-state.json
+
+# OS/editor junk
+.DS_Store
+._*
+*.swp
+*.tmp
+
+# Backups
+*.bak*
+
+# Local backups may contain secrets
+backups/
+
+# Runtime identity/channel state
+**/identity/**
+**/telegram/**
+
+# Provider model caches may include API keys
+**/models.json
